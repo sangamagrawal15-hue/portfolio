@@ -8,9 +8,19 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Sangam Agrawal | Web Designer & Developer",
+  
+title: "Sangam Agrawal | AI/ML & Full Stack Developer",
  description: "Personal portfolio showcasing my projects in AI, Machine Learning, and Full Stack Web Development. Explore my skills, experience, and software projects.",
-  keywords: ["Web Design", "Web Development", "Sangam Agrawal", "Freelance Developer", "Next.js", "React"],
+ keywords: [
+  "Sangam Agrawal",
+  "AI Developer",
+  "Machine Learning",
+  "Full Stack Developer",
+  "Next.js",
+  "React",
+  "TypeScript",
+  "Python",
+],
   authors: [{ name: "Sangam Agrawal" }],
   openGraph: {
     title: "Sangam Agrawal | Web Designer & Developer",
