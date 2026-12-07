@@ -1,43 +1,63 @@
-## Personal Developer Portfolio
+# Personal Developer Portfolio
 
-I'm a B.Tech Computer Science student specializing in AI/ML and Generative AI. I enjoy building web applications, exploring machine learning, and solving real-world problems through technology.
+Welcome to my personal developer portfolio!
 
-This repository contains the source code for my personal portfolio, built using Next.js, React, and TypeScript.
+I'm **Sangam Agrawal**, a B.Tech Computer Science student specializing in **Artificial Intelligence, Machine Learning, and Generative AI**.
 
+I enjoy building practical web applications, experimenting with AI/ML technologies, and solving real-world problems through software development.
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## About This Project
+
+This repository contains the source code for my personal developer portfolio. It serves as a place to showcase my technical skills, projects, and development journey.
+
+## Tech Stack
+
+- **Framework:** Next.js
+- **Frontend:** React
+- **Language:** TypeScript
+- **Styling:** CSS
+- **Deployment:** Vercel
 
 ## Getting Started
 
-First, run the development server:
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/sangamagrawal15-hue/portfolio.git
+cd portfolio
+```
+
+**2. Install dependencies**
+
+```bash
+npm install
+```
+
+**3. Start the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**4. Open your browser**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Visit http://localhost:3000 to view the portfolio locally.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
 
-## Learn More
+The project is configured for deployment on Vercel, which supports automatic deployments from GitHub.
 
-To learn more about Next.js, take a look at the following resources:
+## Contact
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **GitHub:** [sangamagrawal15-hue](https://github.com/sangamagrawal15-hue)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Future Improvements
 
-## Deploy on Vercel
+- Improve mobile responsiveness and accessibility.
+- Add detailed project case studies.
+- Improve performance and SEO.
+- Keep project information and skills updated.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with Next.js, React, and TypeScript.
