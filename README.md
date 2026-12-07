@@ -1,3 +1,10 @@
+## Personal Developer Portfolio
+
+I'm a B.Tech Computer Science student specializing in AI/ML and Generative AI. I enjoy building web applications, exploring machine learning, and solving real-world problems through technology.
+
+This repository contains the source code for my personal portfolio, built using Next.js, React, and TypeScript.
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
